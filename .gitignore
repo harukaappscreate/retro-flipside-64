@@ -1,0 +1,15 @@
+# build outputs
+target/
+__pycache__/
+*.pyc
+/hardware/*_lit.kicad_*
+/hardware/images/
+/hardware/root_uuid.json
+/hardware/symbol_records.json
+/hardware/checks/DRC_kicad7.txt
+fp-info-cache
+*-backups/
+*.kicad_prl
+
+# macOS
+.DS_Store

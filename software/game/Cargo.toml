@@ -1,0 +1,7 @@
+[package]
+name = "flipside"
+description = "The reversi game of the board: rules, computer player, lights, sounds, buttons. No hardware in here"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["haruka_apps"]

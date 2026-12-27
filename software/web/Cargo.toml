@@ -1,0 +1,13 @@
+[package]
+name = "flipside-web"
+description = "The board in a browser"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["haruka_apps"]
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+flipside = { path = "../game" }

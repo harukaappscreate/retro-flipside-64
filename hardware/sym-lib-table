@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "ReversiParts")(type "KiCad")(uri "${KIPRJMOD}/lib/ReversiParts.kicad_sym")(options "")(descr "RETRO FLIPSIDE 64"))
+)

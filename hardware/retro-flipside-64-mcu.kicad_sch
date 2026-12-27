@@ -1,0 +1,4122 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "8bb6f270-39c0-4b9d-b01c-87dc5b345a47")
+  (paper "A3")
+  (title_block
+    (title "RETRO FLIPSIDE 64 - MCU")
+    (date "2026-12-28")
+    (rev "0.1")
+    (company "haruka_apps")
+    (comment 1 "Not built, not tested")
+    (comment 2 "License: MIT (c) 2026 haruka_apps"))
+  (lib_symbols
+    (symbol "ReversiParts:ESP32-S3-WROOM-1"
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at -12.7 26.67 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "ESP32-S3-WROOM-1"
+        (at 12.7 26.67 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" "ReversiParts:ESP32-S3-WROOM-1"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "RF Radio BT ESP ESP32-S3 Espressif onboard PCB antenna"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "ESP32?S3?WROOM?1*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "ESP32-S3-WROOM-1_0_0"
+        (rectangle
+          (start -12.7 25.4)
+          (end 12.7 -25.4)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (text "PSRAM"
+          (at 5.08 2.54 900)
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (symbol "ESP32-S3-WROOM-1_0_1"
+        (polyline
+          (pts
+            (xy 7.62 -1.27)
+            (xy 6.35 -1.27)
+            (xy 6.35 6.35)
+            (xy 7.62 6.35))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "ESP32-S3-WROOM-1_1_1"
+        (pin power_in line
+          (at 0 -27.94 90)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 17.78 180)
+          (length 2.54)
+          (name "IO17"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "10"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 15.24 180)
+          (length 2.54)
+          (name "IO18"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "11"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 -2.54 0)
+          (length 2.54)
+          (name "IO8"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "12"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 12.7 180)
+          (length 2.54)
+          (name "IO19"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "13"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 10.16 180)
+          (length 2.54)
+          (name "IO20"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "14"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 10.16 0)
+          (length 2.54)
+          (name "IO3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "15"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 -17.78 180)
+          (length 2.54)
+          (name "IO46"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "16"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 -5.08 0)
+          (length 2.54)
+          (name "IO9"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "17"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 -7.62 0)
+          (length 2.54)
+          (name "IO10"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "18"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 -10.16 0)
+          (length 2.54)
+          (name "IO11"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "19"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at 0 27.94 270)
+          (length 2.54)
+          (name "3V3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 -12.7 0)
+          (length 2.54)
+          (name "IO12"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "20"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 -15.24 0)
+          (length 2.54)
+          (name "IO13"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "21"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 -17.78 0)
+          (length 2.54)
+          (name "IO14"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "22"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 7.62 180)
+          (length 2.54)
+          (name "IO21"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "23"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 -20.32 180)
+          (length 2.54)
+          (name "IO47"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "24"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 -22.86 180)
+          (length 2.54)
+          (name "IO48"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "25"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 -15.24 180)
+          (length 2.54)
+          (name "IO45"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "26"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 17.78 0)
+          (length 2.54)
+          (name "IO0"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "27"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 5.08 180)
+          (length 2.54)
+          (name "IO35"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "28"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 2.54 180)
+          (length 2.54)
+          (name "IO36"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "29"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -15.24 22.86 0)
+          (length 2.54)
+          (name "EN"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 0 180)
+          (length 2.54)
+          (name "IO37"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "30"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 -2.54 180)
+          (length 2.54)
+          (name "IO38"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "31"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 -5.08 180)
+          (length 2.54)
+          (name "IO39"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "32"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 -7.62 180)
+          (length 2.54)
+          (name "IO40"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "33"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 -10.16 180)
+          (length 2.54)
+          (name "IO41"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "34"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 -12.7 180)
+          (length 2.54)
+          (name "IO42"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "35"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 20.32 180)
+          (length 2.54)
+          (name "RXD0"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "36"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at 15.24 22.86 180)
+          (length 2.54)
+          (name "TXD0"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "37"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 12.7 0)
+          (length 2.54)
+          (name "IO2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "38"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 15.24 0)
+          (length 2.54)
+          (name "IO1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "39"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 7.62 0)
+          (length 2.54)
+          (name "IO4"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -27.94 90)
+          (length 2.54) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "40"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -27.94 90)
+          (length 2.54) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "41"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 5.08 0)
+          (length 2.54)
+          (name "IO5"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 2.54 0)
+          (length 2.54)
+          (name "IO6"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 0 0)
+          (length 2.54)
+          (name "IO7"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 -20.32 0)
+          (length 2.54)
+          (name "IO15"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin bidirectional line
+          (at -15.24 -22.86 0)
+          (length 2.54)
+          (name "IO16"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "9"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "power:GND"
+      (power)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (at 0 -6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Value" "GND"
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "global power"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Power symbol creates a global label with name \"GND\" , ground"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "GND_1_1"
+        (pin power_in line
+          (at 0 0 270)
+          (length 0) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "ReversiParts:C"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0.254))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "C"
+        (at 0.635 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "C_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "ReversiParts:R"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "R"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at -1.778 0 90)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "ReversiParts:SW_Push"
+      (pin_numbers hide)
+      (pin_names
+        (offset 1.016) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "SW"
+        (at 1.27 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "SW_Push"
+        (at 0 -1.524 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "switch normally-open pushbutton push-button"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Push button switch, generic, two pins"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "SW_Push_0_1"
+        (circle
+          (center -2.032 0)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 1.27)
+            (xy 0 3.048))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 1.27)
+            (xy -2.54 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center 2.032 0)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "ReversiParts:TestPoint"
+      (pin_numbers hide)
+      (pin_names
+        (offset 0.762) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "TP"
+        (at 0 6.858 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "TestPoint"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 5.08 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 5.08 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "test point tp"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "test point"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "Pin* Test*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "TestPoint_0_1"
+        (circle
+          (center 0 3.302)
+          (radius 0.762)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "TestPoint_1_1"
+        (pin passive line
+          (at 0 0 90)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "ReversiParts:74AHCT1G125"
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at -2.54 3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "74AHCT1G125"
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "Single Gate Buff Tri-State LVC CMOS"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Single Buffer Gate Tri-State, Low-Voltage CMOS"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "SOT* SG-*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "74AHCT1G125_0_1"
+        (polyline
+          (pts
+            (xy -7.62 6.35)
+            (xy -7.62 -6.35)
+            (xy 5.08 0)
+            (xy -7.62 6.35))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "74AHCT1G125_1_1"
+        (pin input inverted
+          (at 0 10.16 270)
+          (length 7.62)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -15.24 0 0)
+          (length 7.62)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -5.08 -10.16 90)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin tri_state line
+          (at 12.7 0 180)
+          (length 7.62)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -5.08 10.16 270)
+          (length 5.08)
+          (name "VCC"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27))))))))
+  (text "ESP32-S3 (GPIO 35-37 are used inside the module by the PSRAM). No radio is used. GPIO 46 must be low at reset: no pull-up"
+    (at 24.86 35.48 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "e0d34208-a2e2-491d-85c0-da65bc04c5f1"))
+  (polyline
+    (pts
+      (xy 22.86 30.48)
+      (xy 242.61 30.48)
+      (xy 242.61 121.86)
+      (xy 22.86 121.86)
+      (xy 22.86 30.48))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "e8a3c85f-bc3d-427d-9713-c93688231136"))
+  (text "BOOT and EN (only to write the first firmware). Test points"
+    (at 24.86 130.86 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "ece73866-8c3f-42ff-b053-8554af24e202"))
+  (polyline
+    (pts
+      (xy 22.86 125.86)
+      (xy 186.78 125.86)
+      (xy 186.78 159.96)
+      (xy 22.86 159.96)
+      (xy 22.86 125.86))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "d8e47414-5672-46be-8fcb-1817681a5616"))
+  (text "One capacitor on each ADC line, close to the ESP32-S3"
+    (at 24.86 168.96 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "cbc58d73-b0e4-4c3a-9591-dcca542a9bab"))
+  (polyline
+    (pts
+      (xy 22.86 163.96)
+      (xy 187.772 163.96)
+      (xy 187.772 207.08)
+      (xy 22.86 207.08)
+      (xy 22.86 163.96))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "6ea12360-0389-4d17-b803-44872b495097"))
+  (text "LED data: 3.3 V to 5 V"
+    (at 24.86 216.08 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "4377fd08-fcde-440e-80da-882cff6ffe6f"))
+  (polyline
+    (pts
+      (xy 22.86 211.08)
+      (xy 152.828 211.08)
+      (xy 152.828 273.4)
+      (xy 22.86 273.4)
+      (xy 22.86 211.08))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "d45d242b-2f38-4ef1-92b6-8c2ea6939bb6"))
+  (symbol
+    (lib_id "ReversiParts:ESP32-S3-WROOM-1")
+    (at 62.23 80.01 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "a20d08d2-d581-4dc5-a0b5-a8976192ad26")
+    (property "Reference" "U3"
+      (at 49.53 53.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "ESP32-S3-WROOM-1-N16R8"
+      (at 67.23 108.45 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:ESP32-S3-WROOM-1_no_radio"
+      (at 62.23 80.01 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 62.23 80.01 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "ESP32-S3-WROOM-1-N16R8"
+      (at 62.23 80.01 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a5db8859-be1c-4e15-9289-dd6a6f66c74c"))
+    (pin "10"
+      (uuid "0bef6e90-8fe4-4e00-8183-d0eb7302bec1"))
+    (pin "11"
+      (uuid "dfd3d379-685d-4413-9a85-b617835d18e4"))
+    (pin "12"
+      (uuid "a36d3d23-253a-4431-879c-81629c61b70c"))
+    (pin "13"
+      (uuid "d0a49435-1178-4aa1-b238-853dfeca88bf"))
+    (pin "14"
+      (uuid "76951bb2-73fa-42d4-b095-1dd1572a7770"))
+    (pin "15"
+      (uuid "99ba00a3-2422-4344-b2d8-e2464b8d1721"))
+    (pin "16"
+      (uuid "92ce2f4a-b355-42f3-9504-9f0b5da36d85"))
+    (pin "17"
+      (uuid "f580ead6-fdc4-43a6-8a9a-a2ccb11e3611"))
+    (pin "18"
+      (uuid "01b165e9-d693-4b3e-8dcd-bdb3dfa04595"))
+    (pin "19"
+      (uuid "be44aa0a-3d7c-440c-ac67-07ac8d9d6ea5"))
+    (pin "2"
+      (uuid "15b30b77-0eae-4147-b0ee-7a8b590f09b4"))
+    (pin "20"
+      (uuid "02940f93-160f-4eaa-86cd-d64df725d115"))
+    (pin "21"
+      (uuid "0c2dc8a1-24f1-4e22-901e-0aa2da065f30"))
+    (pin "22"
+      (uuid "f7d230fa-24dd-40e1-8141-db00797f1421"))
+    (pin "23"
+      (uuid "f388c9c8-a985-4bc7-8e57-eca4559e737c"))
+    (pin "24"
+      (uuid "f1867dd0-614f-4f08-9d76-6ce78ad8ad40"))
+    (pin "25"
+      (uuid "ba0ac7e1-df0b-425f-95d3-f8c5472c4b5a"))
+    (pin "26"
+      (uuid "94379a0b-efbd-4d91-a3a5-07c27eefd7b8"))
+    (pin "27"
+      (uuid "efde0f9f-6063-45f7-a942-9a81b691faba"))
+    (pin "28"
+      (uuid "15c0b5ef-1231-4114-aad7-b488f6f880a6"))
+    (pin "29"
+      (uuid "5ef5cff8-a2aa-41a8-bed9-0313dcd916f5"))
+    (pin "3"
+      (uuid "9fd1e2e6-28d0-418b-9683-2c9a270d9bfa"))
+    (pin "30"
+      (uuid "63983948-093d-4d8b-8ad9-1cb39f7659e4"))
+    (pin "31"
+      (uuid "14d7d6a6-64a7-4e95-a866-74688043c3e7"))
+    (pin "32"
+      (uuid "46af41dc-9208-43f5-93cf-52c3708d7408"))
+    (pin "33"
+      (uuid "7f15f64b-2c78-423a-97bc-24e692150bf5"))
+    (pin "34"
+      (uuid "00ec5ab5-e2b4-48a4-8e24-c02b1d8145ab"))
+    (pin "35"
+      (uuid "67bc6900-a9f2-4d7e-9f40-fb34103c9c36"))
+    (pin "36"
+      (uuid "50b10093-b33e-4665-b6f7-57f78b1b4739"))
+    (pin "37"
+      (uuid "80287622-b550-4621-a821-cb0871d06e1b"))
+    (pin "38"
+      (uuid "79255384-5fba-432a-a487-d4c36dbb1805"))
+    (pin "39"
+      (uuid "2b8e3178-e1d0-4ccf-b3e7-021732233387"))
+    (pin "4"
+      (uuid "4806f6ff-54f5-4a25-bd82-e860838c16fb"))
+    (pin "40"
+      (uuid "9790a1ef-9126-4e66-b54a-7dc0dac022d3"))
+    (pin "41"
+      (uuid "0622babd-c4cb-4fb5-b9a0-1d6f5b1d34da"))
+    (pin "5"
+      (uuid "15f185f8-7735-45fd-9273-4e0a2ca2bcf4"))
+    (pin "6"
+      (uuid "27bf6e49-4678-43ce-8430-2d8e0ae24289"))
+    (pin "7"
+      (uuid "ce11116f-d130-4498-8a98-de226bc5d855"))
+    (pin "8"
+      (uuid "a85d2faf-0ad0-4713-a935-fea220c327e2"))
+    (pin "9"
+      (uuid "333c7646-d38a-496e-90c7-6d3ef4b07456"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "U3")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 62.23 107.95)
+      (xy 62.23 110.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "997b5bd0-6d8b-4d5b-865c-a919f1e136da"))
+  (symbol
+    (lib_id "power:GND")
+    (at 62.23 110.49 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "a379f11e-647f-4e67-8a42-5ebf2299ffca")
+    (property "Reference" "#PWR_MCU_01"
+      (at 62.23 116.49 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 62.23 114.29 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 62.23 110.49 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 62.23 110.49 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "dc662f21-f75e-472f-b104-287ac663cc91"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "#PWR_MCU_01")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 77.47 62.23)
+      (xy 80.01 62.23))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d2d0e232-c202-4ab5-961c-39d2fc746821"))
+  (global_label "BUZ_A"
+    (shape bidirectional)
+    (at 80.01 62.23 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "6bef03d4-44b9-409f-a78e-c27dac756fb2")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 80.01 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 77.47 64.77)
+      (xy 80.01 64.77))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "197ec75e-6ad7-45ae-a75f-5d6ae7b5b0dc"))
+  (global_label "BUZ_B"
+    (shape bidirectional)
+    (at 80.01 64.77 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "f031e609-eb4d-415a-ba0f-c0309de5cd4b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 80.01 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 46.99 82.55)
+      (xy 44.45 82.55))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b658424b-5f07-4363-9831-b9d5ef766d92"))
+  (global_label "K5A"
+    (shape bidirectional)
+    (at 44.45 82.55 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "9d14cdd4-82e0-410e-9e6d-353abc4525b8")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 44.45 82.55 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 77.47 67.31)
+      (xy 80.01 67.31))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "346ae2f8-4d65-4802-b2bb-f16414c857db"))
+  (global_label "USB_DM"
+    (shape bidirectional)
+    (at 80.01 67.31 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "1b27d839-6612-48ee-baac-a9d1b175657c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 80.01 67.31 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 77.47 69.85)
+      (xy 80.01 69.85))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e5d333eb-e589-4231-9638-6f20f3a1f420"))
+  (global_label "USB_DP"
+    (shape bidirectional)
+    (at 80.01 69.85 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "4c6c17a5-bce3-476b-b2eb-24a092b6744f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 80.01 69.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (no_connect
+    (at 46.99 69.85)
+    (uuid "dcaf9094-8205-44ec-ace5-0398072b0eda"))
+  (wire
+    (pts
+      (xy 77.47 97.79)
+      (xy 80.01 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "56b3d0e5-258e-4095-8b95-60c2bad06971"))
+  (label "LED_DATA"
+    (at 80.01 97.79 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "f2612e17-5413-4121-bf95-11b762199fdd"))
+  (wire
+    (pts
+      (xy 46.99 85.09)
+      (xy 44.45 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4dc849c7-0671-4ca3-91cd-f9b1643ae515"))
+  (global_label "K6A"
+    (shape bidirectional)
+    (at 44.45 85.09 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "73cbe08e-9b01-4d70-bc66-7ddfc599fb52")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 44.45 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 46.99 87.63)
+      (xy 44.45 87.63))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7b62584b-e1e5-4cac-a5cd-d776f34d50c1"))
+  (global_label "BTN_NEW"
+    (shape bidirectional)
+    (at 44.45 87.63 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "28c7b7df-dd5a-495b-88fa-4eaa2edde8c3")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 44.45 87.63 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 46.99 90.17)
+      (xy 44.45 90.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0d7e0cc5-3cc1-44bb-9bee-1c2d922b7367"))
+  (global_label "BTN_LEVEL"
+    (shape bidirectional)
+    (at 44.45 90.17 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "b5acb2ea-67a5-4143-8fdf-bb159e936ccd")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 44.45 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 62.23 52.07)
+      (xy 62.23 49.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d9701416-b541-455d-88e4-585e8729789c"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 62.23 49.53 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "59a9f610-3a0e-488e-a19a-8e0c66545036")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 62.23 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 46.99 92.71)
+      (xy 44.45 92.71))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a4ee3fd3-830a-41e7-a3c9-d9b69d1b854a"))
+  (global_label "BTN_SOUND"
+    (shape bidirectional)
+    (at 44.45 92.71 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "58b0e61c-d893-4a4a-9401-aca21c8b65c6")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 44.45 92.71 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (no_connect
+    (at 46.99 95.25)
+    (uuid "3613ee78-1e8b-4557-b7ad-a7a01be88871"))
+  (no_connect
+    (at 46.99 97.79)
+    (uuid "1f30bfab-a396-4f52-9109-5c7e763f24a3"))
+  (no_connect
+    (at 77.47 72.39)
+    (uuid "e73f750f-b78a-4d88-bf87-f85511978050"))
+  (no_connect
+    (at 77.47 100.33)
+    (uuid "51f6b24e-9704-4697-9c5e-8081cf10da48"))
+  (no_connect
+    (at 77.47 102.87)
+    (uuid "6dc70ed9-1e25-4f99-916c-bf8c739b9a74"))
+  (no_connect
+    (at 77.47 95.25)
+    (uuid "241b9932-421c-4acb-bca8-a07d014df122"))
+  (wire
+    (pts
+      (xy 46.99 62.23)
+      (xy 44.45 62.23))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0d38ae2a-8748-44c7-b4f6-d86889be9219"))
+  (label "BOOT"
+    (at 44.45 62.23 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "51098322-54b1-4afe-bc6b-eaf99033d5de"))
+  (no_connect
+    (at 77.47 74.93)
+    (uuid "79c4f337-7d9b-4f2d-a782-970d07c27f38"))
+  (no_connect
+    (at 77.47 77.47)
+    (uuid "5dd612c6-15d7-4975-a732-e5ffa915b612"))
+  (wire
+    (pts
+      (xy 46.99 57.15)
+      (xy 44.45 57.15))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8683b79e-caab-4acb-96b8-810dd3d5b6fa"))
+  (label "EN"
+    (at 44.45 57.15 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "94283d46-b8c7-43d9-a65a-7aa7a1df8724"))
+  (no_connect
+    (at 77.47 80.01)
+    (uuid "192e833b-a0aa-4fff-aeb5-51acb1d8ba05"))
+  (no_connect
+    (at 77.47 82.55)
+    (uuid "dcbef133-be4c-4297-bf13-8ea97dd36954"))
+  (no_connect
+    (at 77.47 85.09)
+    (uuid "4ad0556c-ab32-4ad1-8f76-c9feac2a1635"))
+  (no_connect
+    (at 77.47 87.63)
+    (uuid "be803eb7-1b75-4993-bfc3-4cfd19c8079d"))
+  (no_connect
+    (at 77.47 90.17)
+    (uuid "44a57c07-7544-489b-9fe5-b7bac6971f0c"))
+  (no_connect
+    (at 77.47 92.71)
+    (uuid "2d7bbf1e-2cc8-4507-88e0-c3dfd0c05463"))
+  (wire
+    (pts
+      (xy 77.47 59.69)
+      (xy 80.01 59.69))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "71e2c0ba-7658-4b35-8601-9ec1a5085f7d"))
+  (label "UART_RX"
+    (at 80.01 59.69 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "2c2a7fc4-9fe6-4b52-a958-bc82682780b0"))
+  (wire
+    (pts
+      (xy 77.47 57.15)
+      (xy 80.01 57.15))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "56043dfc-9f89-439a-97b7-e10197ff453a"))
+  (label "UART_TX"
+    (at 80.01 57.15 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "bf15a2da-578e-412f-b3be-da276e0c7609"))
+  (wire
+    (pts
+      (xy 46.99 67.31)
+      (xy 44.45 67.31))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6476bf4d-a9b8-4deb-ad83-e674be608b68"))
+  (global_label "K7A"
+    (shape bidirectional)
+    (at 44.45 67.31 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "9e0b74cd-1bdc-46a7-82f8-c1ae659332d4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 44.45 67.31 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 46.99 64.77)
+      (xy 44.45 64.77))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "15272582-1a70-43c9-a329-39a25653c754"))
+  (global_label "K8A"
+    (shape bidirectional)
+    (at 44.45 64.77 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "41975242-f5ac-4061-84bf-2ab22db5520a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 44.45 64.77 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 46.99 72.39)
+      (xy 44.45 72.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "07f9397f-f03f-4f35-b066-96a9dc07e554"))
+  (global_label "K1A"
+    (shape bidirectional)
+    (at 44.45 72.39 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "998ac6a6-75ce-4708-92b5-a821fd712308")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 44.45 72.39 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 46.99 74.93)
+      (xy 44.45 74.93))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "36aaf68d-1923-4d55-9f7b-4bfa2fdbe0c0"))
+  (global_label "K2A"
+    (shape bidirectional)
+    (at 44.45 74.93 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "82387a3c-b6f8-49ab-b7fa-b9e02ce839c5")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 44.45 74.93 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 46.99 77.47)
+      (xy 44.45 77.47))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "dc60a67f-81f3-4895-a119-202798c34c13"))
+  (global_label "K3A"
+    (shape bidirectional)
+    (at 44.45 77.47 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "03e64ac6-8b9a-40f5-a3f2-7bbb884899ca")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 44.45 77.47 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 46.99 80.01)
+      (xy 44.45 80.01))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8cb840a1-3d05-4ac0-a613-7b9f309f4db3"))
+  (global_label "K4A"
+    (shape bidirectional)
+    (at 44.45 80.01 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "32994069-a565-4d52-8916-1a33240bc3f7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 44.45 80.01 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (no_connect
+    (at 46.99 100.33)
+    (uuid "8183cba7-34d0-4099-aaad-d367fc932b13"))
+  (no_connect
+    (at 46.99 102.87)
+    (uuid "972b1132-4fa4-4016-8190-a1e478f131e6"))
+  (symbol
+    (lib_id "ReversiParts:C")
+    (at 106.68 55.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "db98558b-2a09-499f-81af-9ba719407a3b")
+    (property "Reference" "C105"
+      (at 109.982 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10u 10V"
+      (at 109.982 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:C_0805_2012Metric"
+      (at 106.68 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 106.68 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CC0805KRX5R6BB106"
+      (at 106.68 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "8481e370-4de9-4e63-aeb9-6079f8b609f4"))
+    (pin "2"
+      (uuid "4ce78447-7562-4828-97e1-df0646a2a228"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "C105")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 106.68 52.07)
+      (xy 106.68 49.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1b6a8329-7434-4016-aeda-047372b3a58e"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 106.68 49.53 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "7e9fcc92-9b48-40bd-8f14-229b263c1c6e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 106.68 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 106.68 59.69)
+      (xy 106.68 62.23))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c908d1bc-7611-43ac-b2cc-4d6cc8ee4e3c"))
+  (symbol
+    (lib_id "power:GND")
+    (at 106.68 62.23 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "b09c3b88-2dcb-4b1a-a92f-d41ae9d54994")
+    (property "Reference" "#PWR_MCU_02"
+      (at 106.68 68.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 106.68 66.03 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 106.68 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 106.68 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "71221437-dc49-4c22-8662-2ba49569726c"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "#PWR_MCU_02")
+          (unit 1)))))
+  (symbol
+    (lib_id "ReversiParts:C")
+    (at 129.54 55.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "0a285f2d-ce35-45f7-9d3f-b93f6be761f1")
+    (property "Reference" "C106"
+      (at 132.842 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 132.842 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:C_0603_1608Metric"
+      (at 129.54 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 129.54 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C0603C104K4RACTU"
+      (at 129.54 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "46740cf6-11b2-448c-92d9-aa025a82e93c"))
+    (pin "2"
+      (uuid "f21e8874-ccef-48e8-bc3f-3163036cb1db"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "C106")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 129.54 52.07)
+      (xy 129.54 49.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "04264fb2-450d-4bf4-a4c6-779b2a084ea9"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 129.54 49.53 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "fa487370-ee78-44c8-8864-8684c3198e60")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 129.54 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 129.54 59.69)
+      (xy 129.54 62.23))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "857bf1b3-a169-445c-b9ab-6f99164ad293"))
+  (symbol
+    (lib_id "power:GND")
+    (at 129.54 62.23 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "a90d416e-0cd7-45aa-bab6-785cb7aff834")
+    (property "Reference" "#PWR_MCU_03"
+      (at 129.54 68.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 129.54 66.03 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 129.54 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 129.54 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "e8d9c370-a78d-44a7-89a2-06311e57a916"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "#PWR_MCU_03")
+          (unit 1)))))
+  (symbol
+    (lib_id "ReversiParts:R")
+    (at 148.59 55.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "964f7932-736e-4f16-8814-bb33e5c50826")
+    (property "Reference" "R104"
+      (at 150.876 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10k"
+      (at 150.876 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:R_0603_1608Metric"
+      (at 148.59 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 148.59 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0603FR-0710KL"
+      (at 148.59 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "57933db6-0a16-4614-bac6-01e1ef1badd1"))
+    (pin "2"
+      (uuid "9e0589b3-36ba-4c13-b604-b404b7ae79b6"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "R104")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 148.59 52.07)
+      (xy 148.59 49.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f6fec12d-881b-4da7-9235-2ed7d90796a1"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 148.59 49.53 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "d0bfb283-6e67-42bb-a964-76c004490f30")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 148.59 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 148.59 59.69)
+      (xy 148.59 62.23))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0ac00f0f-ed23-4383-bdd3-af4789691eb8"))
+  (label "EN"
+    (at 148.59 62.23 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "d135e537-e947-4da3-8861-d0f11d951cea"))
+  (symbol
+    (lib_id "ReversiParts:C")
+    (at 167.64 55.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "52d476cb-7ba9-4f58-b2e1-57bcc6c79bc4")
+    (property "Reference" "C107"
+      (at 170.942 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "1u"
+      (at 170.942 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:C_0603_1608Metric"
+      (at 167.64 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 167.64 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "CL10B105KA8NNNC"
+      (at 167.64 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "d9fce360-c4c3-4021-8661-3433228ba2ee"))
+    (pin "2"
+      (uuid "6662b1c4-6ed3-4475-8ff9-cc01e447cf41"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "C107")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 167.64 52.07)
+      (xy 167.64 49.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d96b4c51-3c87-445f-b1d7-7aedce64333c"))
+  (label "EN"
+    (at 167.64 49.53 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "80c73109-f4ed-4211-ae93-d1d788adae3d"))
+  (wire
+    (pts
+      (xy 167.64 59.69)
+      (xy 167.64 62.23))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ae88aad9-8058-4247-852a-2c64aa7c95c9"))
+  (symbol
+    (lib_id "power:GND")
+    (at 167.64 62.23 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "df0e1a66-f070-4a70-99dd-3fc1618d8c8c")
+    (property "Reference" "#PWR_MCU_04"
+      (at 167.64 68.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 167.64 66.03 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 167.64 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 167.64 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "2c5660b2-8cc8-4a67-8fcc-6e8b34229b16"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "#PWR_MCU_04")
+          (unit 1)))))
+  (symbol
+    (lib_id "ReversiParts:R")
+    (at 186.69 55.88 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ae9709df-1a65-4cc2-bf92-0042c6c35200")
+    (property "Reference" "R105"
+      (at 188.976 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10k"
+      (at 188.976 62.23 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:R_0603_1608Metric"
+      (at 186.69 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 186.69 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0603FR-0710KL"
+      (at 186.69 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "4887ec36-74a3-48e1-ad7a-10611d9dc291"))
+    (pin "2"
+      (uuid "74c6684f-2da0-479c-b35c-97f10acbd821"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "R105")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 186.69 52.07)
+      (xy 186.69 49.53))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "69b1b96c-dd3a-4ce9-a6e2-32906c652155"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 186.69 49.53 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "27917a98-d9bb-41fc-9f42-c5068c92c87a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 186.69 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 186.69 59.69)
+      (xy 186.69 62.23))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "83d5817a-8e14-4849-b51d-2ddec2ed8a31"))
+  (label "BOOT"
+    (at 186.69 62.23 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "7990607a-ffc0-43a3-828e-e59cc826015a"))
+  (symbol
+    (lib_id "ReversiParts:SW_Push")
+    (at 45.72 143.51 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c9fe15f3-05ed-40c2-8394-9d361b1bae07")
+    (property "Reference" "SW901"
+      (at 43.18 136.862 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "BOOT"
+      (at 43.18 148.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:SW_SPST_TL3342"
+      (at 45.72 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 45.72 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "TL3342F160QG"
+      (at 45.72 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "846da766-9288-41a5-b5c0-9b8be915af22"))
+    (pin "2"
+      (uuid "14fba65c-8bc9-4638-89d1-6f79d8f84ab5"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "SW901")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 40.64 143.51)
+      (xy 38.1 143.51))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ae2a4611-ab9c-4843-b57f-208b2459e1da"))
+  (label "BOOT"
+    (at 38.1 143.51 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "f2ad3a97-b406-472e-8ca2-beceb70d5123"))
+  (wire
+    (pts
+      (xy 50.8 143.51)
+      (xy 53.34 143.51))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3b976c2d-2040-4119-b911-39940544a640"))
+  (symbol
+    (lib_id "power:GND")
+    (at 53.34 143.51 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "7d8f19bc-a0fd-4b6e-8cab-c7a175a019fb")
+    (property "Reference" "#PWR_MCU_05"
+      (at 53.34 149.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 53.34 147.31 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 53.34 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 53.34 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "29eab271-8d04-4238-9c97-ad00cb66d148"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "#PWR_MCU_05")
+          (unit 1)))))
+  (symbol
+    (lib_id "ReversiParts:SW_Push")
+    (at 81.28 143.51 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "470b34d6-4d31-4504-aea0-af13473486f0")
+    (property "Reference" "SW902"
+      (at 78.74 136.862 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "EN"
+      (at 78.74 148.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:SW_SPST_TL3342"
+      (at 81.28 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 81.28 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "TL3342F160QG"
+      (at 81.28 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "78799813-a982-4ab7-8b69-6db814207b0a"))
+    (pin "2"
+      (uuid "8deb8167-6cad-41e7-b4c4-578b1a361756"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "SW902")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 76.2 143.51)
+      (xy 73.66 143.51))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a4da9613-93c0-43b3-8b67-8f37701e01e9"))
+  (label "EN"
+    (at 73.66 143.51 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "c3668773-9514-4c5d-9f86-a761ab71de4f"))
+  (wire
+    (pts
+      (xy 86.36 143.51)
+      (xy 88.9 143.51))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "de618661-f8d4-4f85-919d-3e98a01f89ae"))
+  (symbol
+    (lib_id "power:GND")
+    (at 88.9 143.51 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "13b32e72-2d6b-4044-9ed6-35fd556b7f89")
+    (property "Reference" "#PWR_MCU_06"
+      (at 88.9 149.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 88.9 147.31 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 88.9 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 88.9 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "aba54415-a3ac-4233-b9f0-7afde955dcaa"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "#PWR_MCU_06")
+          (unit 1)))))
+  (symbol
+    (lib_id "ReversiParts:TestPoint")
+    (at 106.68 139.7 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "9ff4565a-083b-457d-9989-60d52807d2f2")
+    (property "Reference" "TP1"
+      (at 107.95 138.43 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "5V0"
+      (at 107.95 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:TestPoint_Pad_D1.5mm"
+      (at 106.68 139.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 106.68 139.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "18733185-4964-4fd1-88c5-019ece2ddad5"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "TP1")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 106.68 139.7)
+      (xy 106.68 142.24))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5b945048-aaa9-48ae-b1ce-dcf33b57e657"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 106.68 142.24 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "2650f6d9-3def-4918-a2f2-291e916252c4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 106.68 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (symbol
+    (lib_id "ReversiParts:TestPoint")
+    (at 120.65 139.7 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "a28bbc0a-c209-4150-b2c6-463dbf5944b2")
+    (property "Reference" "TP2"
+      (at 121.92 138.43 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "3V3"
+      (at 121.92 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:TestPoint_Pad_D1.5mm"
+      (at 120.65 139.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 120.65 139.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a64ee1ce-9393-41bc-9f47-2bce8d1c6f88"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "TP2")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 120.65 139.7)
+      (xy 120.65 142.24))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8ae3fabb-7dab-4325-b5dd-66ff77a5a2c0"))
+  (global_label "3V3"
+    (shape bidirectional)
+    (at 120.65 142.24 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "0ea4ae99-d885-4606-a7c5-6c35adb17a87")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 120.65 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (symbol
+    (lib_id "ReversiParts:TestPoint")
+    (at 135.89 139.7 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "4579b4de-a5e1-4904-89a6-c78c8eaf785d")
+    (property "Reference" "TP3"
+      (at 137.16 138.43 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "GND"
+      (at 137.16 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:TestPoint_Pad_D1.5mm"
+      (at 135.89 139.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 135.89 139.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "fb9e6ea3-7765-4932-b5b4-1925d5bb6825"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "TP3")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 135.89 139.7)
+      (xy 135.89 142.24))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "937a9cb8-7d25-44fb-a908-ec4de9b13f08"))
+  (symbol
+    (lib_id "power:GND")
+    (at 135.89 142.24 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "a5a87b27-15ba-479b-b290-ff0a4414110a")
+    (property "Reference" "#PWR_MCU_07"
+      (at 135.89 148.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 135.89 146.04 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 135.89 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 135.89 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "641c30b8-6128-4874-9800-ada6daea7b55"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "#PWR_MCU_07")
+          (unit 1)))))
+  (symbol
+    (lib_id "ReversiParts:TestPoint")
+    (at 149.86 139.7 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "e294be0a-f934-4db9-9a71-c16dbba9912e")
+    (property "Reference" "TP4"
+      (at 151.13 138.43 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "UART_TX"
+      (at 151.13 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:TestPoint_Pad_D1.5mm"
+      (at 149.86 139.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 149.86 139.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "93bd757b-029a-4c08-8819-34abfdd43f4e"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "TP4")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 149.86 139.7)
+      (xy 149.86 142.24))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0d75281d-6337-49b7-b233-84b7c5a609e0"))
+  (label "UART_TX"
+    (at 149.86 142.24 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "34adc97c-e99c-46fb-b561-ded008d4c15e"))
+  (symbol
+    (lib_id "ReversiParts:TestPoint")
+    (at 168.91 139.7 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "b0622c94-f76a-4dbd-a77c-f9ffaa3e8b2b")
+    (property "Reference" "TP5"
+      (at 170.18 138.43 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "UART_RX"
+      (at 170.18 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:TestPoint_Pad_D1.5mm"
+      (at 168.91 139.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 168.91 139.7 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a49702fe-f729-43f1-af67-71aa6b1097fc"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "TP5")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 168.91 139.7)
+      (xy 168.91 142.24))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5d88941d-af7d-4fb8-a7c5-39b9965fb3b6"))
+  (label "UART_RX"
+    (at 168.91 142.24 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "9a8342e8-cc5d-436e-9a06-63582c89ab60"))
+  (symbol
+    (lib_id "ReversiParts:C")
+    (at 33.02 189.23 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e3ad5e1e-0906-4f33-8c9d-7285ab148e14")
+    (property "Reference" "C108"
+      (at 36.322 184.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 36.322 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:C_0603_1608Metric"
+      (at 33.02 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 33.02 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C0603C104K4RACTU"
+      (at 33.02 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "8a2a55da-04dc-41bb-b8b6-4f6e9ed55ee4"))
+    (pin "2"
+      (uuid "ac658b2e-d19f-4a8b-8606-b33441468af9"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "C108")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 33.02 185.42)
+      (xy 33.02 182.88))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ce0636ff-4ac5-4fbc-aad5-314ce93fc02d"))
+  (global_label "K1A"
+    (shape bidirectional)
+    (at 33.02 182.88 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "c1772b8d-c7f4-45c0-8e70-99fc79306128")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 33.02 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 33.02 193.04)
+      (xy 33.02 195.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2fa3c1f8-795e-45a7-a464-7da6ce248c95"))
+  (symbol
+    (lib_id "power:GND")
+    (at 33.02 195.58 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "823f39e0-ec5b-4fbe-8675-36c4e25dbf07")
+    (property "Reference" "#PWR_MCU_08"
+      (at 33.02 201.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 33.02 199.38 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 33.02 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 33.02 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "77cd1da1-195f-4994-baa6-7cbd5350668e"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "#PWR_MCU_08")
+          (unit 1)))))
+  (symbol
+    (lib_id "ReversiParts:C")
+    (at 53.34 189.23 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ad378b67-4e6f-4a84-b3b7-022015f7d365")
+    (property "Reference" "C109"
+      (at 56.642 184.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 56.642 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:C_0603_1608Metric"
+      (at 53.34 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 53.34 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C0603C104K4RACTU"
+      (at 53.34 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "9dbe667e-6bf1-492b-bd36-6e4cfe124b86"))
+    (pin "2"
+      (uuid "2a478172-7a3e-43b0-8743-a85529b56cfd"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "C109")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 53.34 185.42)
+      (xy 53.34 182.88))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "011aa4a9-8157-4746-bb1c-332711a4065f"))
+  (global_label "K2A"
+    (shape bidirectional)
+    (at 53.34 182.88 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "5dc715c6-9c71-4b37-8ba0-176a478d5052")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 53.34 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 53.34 193.04)
+      (xy 53.34 195.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "04c63f60-4239-422e-bbc3-d2283b8cac4f"))
+  (symbol
+    (lib_id "power:GND")
+    (at 53.34 195.58 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "4b3ec404-8666-4ecc-a190-90fc233b4e73")
+    (property "Reference" "#PWR_MCU_09"
+      (at 53.34 201.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 53.34 199.38 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 53.34 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 53.34 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "4a8ee0bd-b467-477d-b217-38108236856a"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "#PWR_MCU_09")
+          (unit 1)))))
+  (symbol
+    (lib_id "ReversiParts:C")
+    (at 72.39 189.23 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "419acd18-d9d1-4cc1-8718-f242c8a54e43")
+    (property "Reference" "C110"
+      (at 75.692 184.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 75.692 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:C_0603_1608Metric"
+      (at 72.39 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 72.39 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C0603C104K4RACTU"
+      (at 72.39 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "3e7c1861-9183-49c0-9a35-8745a1813101"))
+    (pin "2"
+      (uuid "49335987-ede6-42bb-8f7a-77d44422099f"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "C110")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 72.39 185.42)
+      (xy 72.39 182.88))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bd6e252c-7759-49c6-aa1e-74c15e646a28"))
+  (global_label "K3A"
+    (shape bidirectional)
+    (at 72.39 182.88 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "9e19f96c-9fd7-49d0-b9c1-3d3cdae961f7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 72.39 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 72.39 193.04)
+      (xy 72.39 195.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3a48c1ce-3dd8-4917-8c3e-9a3d3d897a0d"))
+  (symbol
+    (lib_id "power:GND")
+    (at 72.39 195.58 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "da85a0b3-abda-4357-af5f-5747aec065d7")
+    (property "Reference" "#PWR_MCU_10"
+      (at 72.39 201.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 72.39 199.38 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 72.39 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 72.39 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "64e9cd02-d691-4821-abfc-d4c303771d46"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "#PWR_MCU_10")
+          (unit 1)))))
+  (symbol
+    (lib_id "ReversiParts:C")
+    (at 92.71 189.23 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "47c84f7a-19ba-4092-8804-ee2a3127f3f8")
+    (property "Reference" "C111"
+      (at 96.012 184.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 96.012 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:C_0603_1608Metric"
+      (at 92.71 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 92.71 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C0603C104K4RACTU"
+      (at 92.71 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "4cd20d40-d0ac-4aa1-acdc-cfba545f1c17"))
+    (pin "2"
+      (uuid "d2665a1c-969c-41d6-b409-89cb24229b66"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "C111")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 92.71 185.42)
+      (xy 92.71 182.88))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ecf7487d-d7e1-49b2-b039-002c6616f7f9"))
+  (global_label "K4A"
+    (shape bidirectional)
+    (at 92.71 182.88 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "9007439a-d26b-4bb6-b272-def0713f0e91")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 92.71 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 92.71 193.04)
+      (xy 92.71 195.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "efecfe44-ff64-4aac-b343-4c325e536fcb"))
+  (symbol
+    (lib_id "power:GND")
+    (at 92.71 195.58 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "8a32fada-fde5-4deb-a127-4bec7bbb4883")
+    (property "Reference" "#PWR_MCU_11"
+      (at 92.71 201.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 92.71 199.38 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 92.71 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 92.71 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "f3fddead-c499-41dc-b2c8-765106dc1cd4"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "#PWR_MCU_11")
+          (unit 1)))))
+  (symbol
+    (lib_id "ReversiParts:C")
+    (at 111.76 189.23 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbd128b6-53fc-4d4a-a890-ad0387de2d67")
+    (property "Reference" "C112"
+      (at 115.062 184.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 115.062 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:C_0603_1608Metric"
+      (at 111.76 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 111.76 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C0603C104K4RACTU"
+      (at 111.76 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "f3843416-b607-4bd5-9ac4-967a53814b85"))
+    (pin "2"
+      (uuid "c5ae8d59-d37d-438f-a57c-645a51c550d9"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "C112")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 111.76 185.42)
+      (xy 111.76 182.88))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "636bfd7a-1c7e-49f9-a474-85d337c32259"))
+  (global_label "K5A"
+    (shape bidirectional)
+    (at 111.76 182.88 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "bbdd7520-e2ae-4a32-a09d-e68c98536840")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 111.76 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 111.76 193.04)
+      (xy 111.76 195.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f593ac15-4da9-4633-882c-ade0ce9f3303"))
+  (symbol
+    (lib_id "power:GND")
+    (at 111.76 195.58 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "b7c6a9db-14bb-41bd-b218-258db08b12a1")
+    (property "Reference" "#PWR_MCU_12"
+      (at 111.76 201.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 111.76 199.38 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 111.76 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 111.76 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "8a9a9436-fb86-47a8-8ded-e81d316dd85b"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "#PWR_MCU_12")
+          (unit 1)))))
+  (symbol
+    (lib_id "ReversiParts:C")
+    (at 132.08 189.23 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "4f40737d-f2c0-42d1-a2a1-05af2b6c59ef")
+    (property "Reference" "C113"
+      (at 135.382 184.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 135.382 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:C_0603_1608Metric"
+      (at 132.08 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 132.08 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C0603C104K4RACTU"
+      (at 132.08 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "b6f5fe85-6121-44f9-ad9f-9630e9e1f7dd"))
+    (pin "2"
+      (uuid "e895bbc8-b543-49ee-8892-696482f82883"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "C113")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 132.08 185.42)
+      (xy 132.08 182.88))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7edc197a-166b-4bde-951e-a1fb468f208c"))
+  (global_label "K6A"
+    (shape bidirectional)
+    (at 132.08 182.88 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "da0d2c4d-771d-4c5f-afe4-497bb8f46789")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 132.08 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 132.08 193.04)
+      (xy 132.08 195.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c7ba3455-fb8d-4710-b4b5-1dfc0710d869"))
+  (symbol
+    (lib_id "power:GND")
+    (at 132.08 195.58 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "77fd27e3-dd91-4af1-950b-e0eb870c939b")
+    (property "Reference" "#PWR_MCU_13"
+      (at 132.08 201.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 132.08 199.38 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 132.08 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 132.08 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "d1616c71-189d-420a-8797-9ba556418dad"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "#PWR_MCU_13")
+          (unit 1)))))
+  (symbol
+    (lib_id "ReversiParts:C")
+    (at 152.4 189.23 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e82fb74f-5513-4322-97f7-e9e877fab013")
+    (property "Reference" "C114"
+      (at 155.702 184.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 155.702 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:C_0603_1608Metric"
+      (at 152.4 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 152.4 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C0603C104K4RACTU"
+      (at 152.4 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "dc56b3d6-f0c7-484a-809f-de927480e2fa"))
+    (pin "2"
+      (uuid "809c5d15-c11d-44c9-9e08-9a435532198a"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "C114")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 152.4 185.42)
+      (xy 152.4 182.88))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1a9e9cec-945d-44ac-8096-46954deda4aa"))
+  (global_label "K7A"
+    (shape bidirectional)
+    (at 152.4 182.88 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "85e25af1-f601-4a67-ba92-695147139534")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 152.4 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 152.4 193.04)
+      (xy 152.4 195.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "37ed7b28-e8f3-4d93-bac8-337912a157f7"))
+  (symbol
+    (lib_id "power:GND")
+    (at 152.4 195.58 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "ebcc4c15-1507-45ca-b370-fce7c310086e")
+    (property "Reference" "#PWR_MCU_14"
+      (at 152.4 201.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 152.4 199.38 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 152.4 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 152.4 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "f20feae1-592c-43ab-998a-2675fcd165ed"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "#PWR_MCU_14")
+          (unit 1)))))
+  (symbol
+    (lib_id "ReversiParts:C")
+    (at 171.45 189.23 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "2b84d9c9-a20b-44a5-8b13-1100edaf3b6a")
+    (property "Reference" "C115"
+      (at 174.752 184.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 174.752 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:C_0603_1608Metric"
+      (at 171.45 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 171.45 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C0603C104K4RACTU"
+      (at 171.45 189.23 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "12331b84-c09e-486a-b3c6-cf292fcddf11"))
+    (pin "2"
+      (uuid "ff84d616-34c0-4c6e-bfc1-40feba19337a"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "C115")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 171.45 185.42)
+      (xy 171.45 182.88))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f2254a95-b621-4a53-bb24-6822d7c817df"))
+  (global_label "K8A"
+    (shape bidirectional)
+    (at 171.45 182.88 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "7b462be8-0f84-4e9d-a604-c2ab7ebddc90")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 171.45 182.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 171.45 193.04)
+      (xy 171.45 195.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e00083f5-26e1-4836-8516-571d9efa553f"))
+  (symbol
+    (lib_id "power:GND")
+    (at 171.45 195.58 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "570b51c4-9329-41b3-86ba-654d6cd283f1")
+    (property "Reference" "#PWR_MCU_15"
+      (at 171.45 201.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 171.45 199.38 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 171.45 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 171.45 195.58 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "4a5a7499-1b93-4423-afa0-7998404780a8"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "#PWR_MCU_15")
+          (unit 1)))))
+  (symbol
+    (lib_id "ReversiParts:R")
+    (at 31.75 243.84 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "372eafb8-5aae-4857-8d5e-32012017147b")
+    (property "Reference" "R106"
+      (at 34.036 238.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "10k"
+      (at 34.036 250.19 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:R_0603_1608Metric"
+      (at 31.75 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 31.75 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0603FR-0710KL"
+      (at 31.75 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a6760bda-c32a-499e-9697-a286c87a32ec"))
+    (pin "2"
+      (uuid "3691054c-254b-4b0c-a018-fdfe38f6e911"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "R106")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 31.75 240.03)
+      (xy 31.75 237.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ded3cc5a-f547-44d3-80f3-3f81fea2c8ee"))
+  (label "LED_DATA"
+    (at 31.75 237.49 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "76248558-4949-4b93-a52a-573864c3d511"))
+  (wire
+    (pts
+      (xy 31.75 247.65)
+      (xy 31.75 250.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9115539a-c7bc-43fd-b56c-de9a5b34fbfb"))
+  (symbol
+    (lib_id "power:GND")
+    (at 31.75 250.19 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "ea0a751c-8953-419f-b102-fdac76acf4b4")
+    (property "Reference" "#PWR_MCU_16"
+      (at 31.75 256.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 31.75 253.99 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 31.75 250.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 31.75 250.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "e58907af-81e8-4ab1-9c95-956d09aa3ee3"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "#PWR_MCU_16")
+          (unit 1)))))
+  (symbol
+    (lib_id "ReversiParts:74AHCT1G125")
+    (at 78.74 250.19 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "34bfc95e-fe5d-49a2-a7c9-af22cc56e8c6")
+    (property "Reference" "U4"
+      (at 66.04 241.03 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "74AHCT1G125"
+      (at 83.74 260.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:SOT-23-5"
+      (at 78.74 250.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 78.74 250.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "74AHCT1G125W5-7"
+      (at 78.74 250.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "8807ea96-a524-4064-adef-8900a73e4d59"))
+    (pin "2"
+      (uuid "791e4e48-ba06-48a6-9ce2-a5d242ba33a0"))
+    (pin "3"
+      (uuid "86c9a0a6-db72-4c64-b18d-b195f8ecce41"))
+    (pin "4"
+      (uuid "599c51a9-c7cd-4612-82d7-ac25f72e03ee"))
+    (pin "5"
+      (uuid "da846ebd-3734-4320-ae45-df346f93482c"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "U4")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 78.74 240.03)
+      (xy 78.74 237.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a8cb16c7-53e8-4948-a32a-2c6ef0ed71fb"))
+  (symbol
+    (lib_id "power:GND")
+    (at 78.74 237.49 180)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "23e62346-0100-4738-89a1-fc5f530ad5b4")
+    (property "Reference" "#PWR_MCU_17"
+      (at 78.74 243.49 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 78.74 241.29 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 78.74 237.49 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 78.74 237.49 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "43523cd9-005f-471a-9d16-46ff0bb30159"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "#PWR_MCU_17")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 63.5 250.19)
+      (xy 60.96 250.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5ca05184-e592-4a53-8f2c-24b09f404f1d"))
+  (label "LED_DATA"
+    (at 60.96 250.19 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "87745f3a-10ae-4f77-a8c9-833d0a68db75"))
+  (wire
+    (pts
+      (xy 73.66 260.35)
+      (xy 73.66 262.89))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cc329c28-f467-40ea-ac1e-bc877d29a635"))
+  (symbol
+    (lib_id "power:GND")
+    (at 73.66 262.89 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "5d01572e-b111-4474-9c9d-0120a6ff4b3f")
+    (property "Reference" "#PWR_MCU_18"
+      (at 73.66 268.89 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 73.66 266.69 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 73.66 262.89 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 73.66 262.89 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "0870b0c9-a47a-4f16-9486-e8faf9b5812e"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "#PWR_MCU_18")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 91.44 250.19)
+      (xy 93.98 250.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c4fe53ab-92b2-4825-aee9-3c9220c7d8b5"))
+  (label "LED_BUF"
+    (at 93.98 250.19 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "d6aa1b9b-e41d-4346-8c3f-1ce00d168388"))
+  (wire
+    (pts
+      (xy 73.66 240.03)
+      (xy 73.66 237.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9dbfd67b-87bb-4a43-8ba3-538a21764aa0"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 73.66 237.49 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "164f4038-a721-4dd0-a8b2-8c241036855b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 73.66 237.49 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (symbol
+    (lib_id "ReversiParts:C")
+    (at 119.38 243.84 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "13c48d90-137b-4f15-94d1-7659ae20b450")
+    (property "Reference" "C116"
+      (at 122.682 238.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "100n"
+      (at 122.682 250.19 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:C_0603_1608Metric"
+      (at 119.38 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 119.38 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "C0603C104K4RACTU"
+      (at 119.38 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "c910c271-696d-40d0-83dc-ce8e0a773ce7"))
+    (pin "2"
+      (uuid "628ca024-9a19-4df2-8818-3932196a6808"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "C116")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 119.38 240.03)
+      (xy 119.38 237.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "21120320-050c-41ac-a0d5-c887763d4963"))
+  (global_label "5V0"
+    (shape bidirectional)
+    (at 119.38 237.49 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "8189a1ce-5220-4186-924e-6649540d7ed1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 237.49 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (wire
+    (pts
+      (xy 119.38 247.65)
+      (xy 119.38 250.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b68c2e22-5a43-4e6c-a2a2-6ffd42f7268e"))
+  (symbol
+    (lib_id "power:GND")
+    (at 119.38 250.19 0)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "acdb9569-5b85-4d52-aee4-181bb837264e")
+    (property "Reference" "#PWR_MCU_19"
+      (at 119.38 256.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 119.38 253.99 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 119.38 250.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 119.38 250.19 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "2606ffa6-96dd-430a-9b49-fd5c105bd543"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "#PWR_MCU_19")
+          (unit 1)))))
+  (symbol
+    (lib_id "ReversiParts:R")
+    (at 138.43 243.84 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3935cc57-6065-4ec1-afb6-4154247affe1")
+    (property "Reference" "R107"
+      (at 140.716 238.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "330R"
+      (at 140.716 250.19 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "ReversiParts:R_0603_1608Metric"
+      (at 138.43 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 138.43 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "RC0603FR-07330RL"
+      (at 138.43 243.84 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "070b0dd4-5166-4b64-8da3-4a48710497ca"))
+    (pin "2"
+      (uuid "6f92ddc1-21fa-4133-9d7b-f3c3edddeb2f"))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218/44c6267a-fcd4-4b9d-b419-4e2904506350"
+          (reference "R107")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 138.43 240.03)
+      (xy 138.43 237.49))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7a49b487-dc5c-42c6-bcc4-4ab848604296"))
+  (label "LED_BUF"
+    (at 138.43 237.49 90)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid "c03a9b18-62b5-4609-bb59-16c93aa0d2a0"))
+  (wire
+    (pts
+      (xy 138.43 247.65)
+      (xy 138.43 250.19))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1f0aa2cc-6113-4665-90fe-66d3d0bcedfb"))
+  (global_label "LED0"
+    (shape bidirectional)
+    (at 138.43 250.19 270)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "5a83aa22-02c1-416f-a782-acdd13f46a3f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 138.43 250.19 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (text "MCU: ESP32-S3-WROOM-1-N16R8, BOOT / EN, test points, LED data at 5 V"
+    (at 22.86 22.86 0)
+    (effects
+      (font
+        (size 2.2 2.2) bold)
+      (justify left bottom))
+    (uuid "bd80eadb-a6b4-4ba6-83ce-da5d8f30d885")))

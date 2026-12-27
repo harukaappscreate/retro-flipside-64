@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RETRO FLIPSIDE 64</title>
+<meta name="description" content="A reversi board. Pull the plug, turn it over, and scan the back: the game is still there.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%231b6b4c'/%3E%3Cpath d='M8 3a5 5 0 0 0 0 10z' fill='%23f07a1a'/%3E%3Cpath d='M8 3a5 5 0 0 1 0 10z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+:root { --felt:#dfe9e1; --ink:#0c2f22; --mask:#1b6b4c; --orange:#d9560b; --line:#0c2f2233; --w:min(100%, calc((100svh - 118px) * .7917)); }
+* { box-sizing:border-box; }
+html { background:var(--felt); color:var(--ink); font:17px/1.55 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif; -webkit-text-size-adjust:100%; overflow-x:hidden; }
+body { margin:0; }
+main { max-width:1280px; margin:0 auto; padding:0 clamp(12px,3vw,40px) 64px; display:grid; grid-template-columns:minmax(0,1.12fr) minmax(0,1fr); gap:0 clamp(24px,5vw,72px); }
+#table { position:relative; padding-top:64px; }
+#stage { position:relative; width:var(--w); max-width:760px; margin:0 auto; aspect-ratio:114/144; perspective:1800px; }
+#board { position:absolute; inset:0; transform-style:preserve-3d; transition:transform .9s cubic-bezier(.45,.05,.25,1); }
+#board.over { transform:rotateY(180deg); }
+.face { position:absolute; inset:0; backface-visibility:hidden; -webkit-backface-visibility:hidden; filter:drop-shadow(0 10px 14px #0c2f2255); }
+.face img, .face canvas { position:absolute; inset:0; width:100%; height:100%; display:block; pointer-events:none; user-select:none; -webkit-user-select:none; }
+#back { transform:rotateY(180deg); }
+#front canvas { mix-blend-mode:screen; }
+#board.over #front, #board:not(.over) #back { visibility:hidden; transition:visibility 0s .45s; }
+#board.over #back, #board:not(.over) #front { visibility:visible; transition:visibility 0s .45s; }
+#cells { position:absolute; left:7.895%; top:23.958%; width:84.21%; height:66.667%; display:grid; grid-template:repeat(8,1fr)/repeat(8,1fr); touch-action:none; }
+#cells button, .key { appearance:none; border:0; padding:0; margin:0; background:none; cursor:pointer; touch-action:none; -webkit-tap-highlight-color:transparent; border-radius:3px; }
+.key { position:absolute; width:10.2%; height:8.4%; top:12.8%; }
+#cells button:focus-visible, .key:focus-visible, #open:focus-visible { outline:3px solid #fff; outline-offset:-3px; }
+button:focus-visible, a:focus-visible { outline:3px solid var(--orange); outline-offset:2px; }
+#plug { position:absolute; z-index:3; left:50%; top:-170px; width:12.6%; height:auto; transform:translate(-50%,0); padding:0; border:0; background:none; cursor:grab; transition:top .28s cubic-bezier(.3,1.3,.5,1); -webkit-tap-highlight-color:transparent; }
+#plug svg { display:block; width:100%; height:auto; filter:drop-shadow(0 4px 4px #0c2f2244); }
+#open { position:absolute; left:7.9%; top:24.3%; width:84.2%; height:66.4%; display:flex; align-items:flex-end; justify-content:center; padding-bottom:4%; text-decoration:none; }
+#open span { background:var(--orange); color:#fff; font-weight:700; padding:12px 22px; border-radius:4px; }
+html:not(.touch) #open span { display:none; }
+#acts { display:flex; gap:10px; justify-content:center; margin:16px auto 0; flex-wrap:wrap; }
+#acts button { font:inherit; font-weight:650; color:var(--ink); background:none; border:2px solid var(--ink); border-radius:4px; padding:8px 18px; cursor:pointer; min-width:9.5em; }
+@media (hover:hover) { #acts button:hover { background:var(--ink); color:var(--felt); } }
+#say { padding-top:26px; min-width:0; }
+.lang { display:flex; justify-content:flex-end; gap:4px; }
+.lang button { font:inherit; font-size:14px; padding:5px 10px; border:0; border-radius:4px; background:none; color:var(--ink); cursor:pointer; }
+.lang button[aria-pressed=true] { background:var(--ink); color:var(--felt); }
+h1 { font-size:clamp(30px,3.7vw,50px); line-height:1.08; letter-spacing:-.018em; margin:26px 0 18px; text-wrap:balance; }
+html[lang=ja] h1 { letter-spacing:0; line-height:1.25; font-size:clamp(27px,3vw,40px); }
+p { margin:0 0 12px; max-width:58ch; }
+#now { border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); padding:14px 0 12px; margin:24px 0; display:grid; grid-template-columns:auto auto 1fr; gap:2px 26px; align-items:baseline; }
+#now b { font-size:40px; line-height:1; font-variant-numeric:tabular-nums; }
+#now .you b { color:var(--orange); }
+#turn { font-weight:650; }
+#wire { grid-column:1/-1; font-size:16px; min-height:3.1em; margin-top:8px; max-width:none; }
+dl { margin:0; display:grid; gap:14px; }
+dt { font-weight:700; } dd { margin:2px 0 0; max-width:60ch; }
+.small { font-size:14.5px; margin-top:22px; }
+kbd { font:14px ui-monospace,Menlo,monospace; border:1px solid var(--ink); border-radius:3px; padding:0 5px; }
+a { color:inherit; }
+dialog { border:0; padding:0; background:#fff; max-width:none; max-height:none; }
+dialog::backdrop { background:#0c2f22e6; }
+dialog img { display:block; width:min(96vw,96vh); height:auto; image-rendering:pixelated; }
+[hidden] { display:none !important; }
+@media (max-width:860px) {
+  :root { --w:100%; }
+  main { display:block; }
+  #table { padding-top:56px; }
+  #say { padding-top:18px; }
+  h1 { margin-top:14px; }
+}
+@media (prefers-reduced-motion:reduce) { #board, #plug { transition-duration:.01s; } }
+</style>
+</head>
+<body>
+<main>
+  <section id="table" aria-label="The board">
+    <div id="stage">
+      <button id="plug" type="button" aria-pressed="true"><svg viewBox="0 0 60 400" aria-hidden="true">
+        <rect x="24" y="0" width="12" height="230" fill="#20262a"/>
+        <path d="M20 222h20l4 26H16z" fill="#2b3338"/><rect x="6" y="246" width="48" height="104" rx="9" fill="#2b3338"/><path d="M22 268h16M22 276h16M22 284h16" stroke="#4a555c" stroke-width="2.5"/>
+        <rect x="9" y="350" width="42" height="34" rx="4" fill="#c6cace"/><rect x="9" y="350" width="42" height="5" fill="#8f969b"/></svg></button>
+      <div id="board">
+        <div class="face" id="front"><img src="board.webp" alt="" draggable="false"><canvas id="lights" aria-hidden="true"></canvas>
+          <button class="key" data-k="1" style="left:60.7%" type="button" aria-label="NEW, hold for one second"></button><button class="key" data-k="2" style="left:71.2%" type="button" aria-label="LEVEL"></button><button class="key" data-k="4" style="left:81.7%" type="button" aria-label="SOUND"></button>
+          <div id="cells" role="grid" aria-label="Reversi board"></div></div>
+        <div class="face" id="back"><img src="back.webp" alt="The back of the board: a large QR code that holds the game" draggable="false"><a id="open" href="@URL@" target="_blank" rel="noopener"><span data-t="open"></span></a></div>
+      </div>
+    </div>
+    <div id="acts"><button id="power" type="button"></button><button id="flip" type="button"></button><button id="big" type="button" hidden></button></div>
+  </section>
+  <section id="say">
+    <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">English</button><button type="button" data-lang="ja" aria-pressed="false">日本語</button></div>
+    <h1 data-t="h1"></h1>
+    <p data-t="lead"></p>
+    <div id="now"><span class="you">YOU <b id="n0">2</b></span><span>CPU <b id="n1">2</b></span><span id="turn" aria-live="polite"></span><div id="wire"></div></div>
+    <dl id="facts"></dl>
+    <p class="small" data-t="small"></p>
+  </section>
+</main>
+<dialog id="code"><img src="data:image/png;base64,@QR@" alt="QR code of the game"></dialog>
+<script>
+const WASM = '@WASM@';
+const T = {
+ en: { h1: 'Pull the plug, turn it over, scan the back. The game is still there.',
+  lead: 'A reversi board with 64 buttons and 64 lights. Its back carries the same game once more, printed as one QR code. Press a blinking square to begin.',
+  off: 'Pull the plug', on: 'Plug it in', over: 'Turn over', front: 'Turn back', big: 'Larger code', open: 'Open the game',
+  turn: ['The board sets up', 'Your turn', 'Lights are turning', 'The computer thinks', 'No square: pass', 'Counting', 'YOU win', 'CPU wins', 'A draw', 'No power', 'White to play'],
+  level: ['level 1', 'level 2', 'level 3', 'two players'],
+  rest: 'Every row of eight buttons shares one wire. Press a square to see its voltage.',
+  volt: (r, mv, c) => `Row ${r}: the wire is at ${mv} mV, so it is column ${c}.`,
+  dead: 'The lights are off. Turn the board over and point your phone at it.',
+  facts: [['Eight buttons, one wire', 'Resistors sit between the buttons of a row. The one you press sets the voltage on the wire, and the board reads eight voltages every millisecond. That is why no connection has to pass through the board under the code.'],
+   ['The same opponent', 'On levels 2 and 3 the board and the code choose the same squares. We compared them on 2,000 positions.'],
+   ['What is in the code', 'The whole program, 3,087 characters. Your phone also needs the player, <a href="https://kitao.dev/playload/">Playload</a> by kitao, and gets it over the internet. A game always starts from the beginning.'],
+   ['The three buttons', 'NEW: hold for a second. LEVEL: 1, 2, 3 or two players. SOUND: on and off. With a keyboard: arrows and <kbd>Enter</kbd>.']],
+  small: 'This page runs the program of the board. The board itself is a design and has not been built yet. Tones are one octave lower here than on the board. An unofficial project by one person, not connected with Playload or Pyxel. QR Code is a registered trademark of DENSO WAVE INCORPORATED. MIT License, © 2026 haruka_apps. <a href="https://github.com/harukaappscreate/retro-flipside-64">Schematics, code and more</a>' },
+ ja: { h1: '電源を抜いて、<br>裏返して、読む。<br>ゲームは、まだそこにある。',
+  lead: '64 個のボタンと 64 個の光で遊ぶリバーシの基板です。裏には、同じゲームがもう 1 つ、大きな QR コードで印刷してあります。点滅しているマスを押すと始まります。',
+  off: '電源を抜く', on: '電源をつなぐ', over: '裏返す', front: '表に戻す', big: 'QR を大きく', open: 'ゲームを開く',
+  turn: ['並べています', 'あなたの番', '裏返しています', 'CPU が考えています', '置けないのでパス', '数えています', 'YOU の勝ち', 'CPU の勝ち', '引き分け', '電源オフ', '白の番'],
+  level: ['レベル 1', 'レベル 2', 'レベル 3', '2 人対戦'],
+  rest: '横 1 列のボタン 8 個が、1 本の線につながっています。押すと、その電圧が出ます。',
+  volt: (r, mv, c) => `${r} の行：線の電圧は ${mv} mV。だから ${c} の列です。`,
+  dead: '光が消えました。裏返して、スマホを向けてください。',
+  facts: [['1 本の線に、ボタン 8 個', 'ボタンとボタンの間に抵抗があります。押した場所で線の電圧が変わり、基板は 8 本の電圧を 1 ミリ秒ごとに読みます。だから、QR の真裏に穴をあけずに済みました。'],
+   ['同じ相手', 'レベル 2 と 3 では、基板も QR のゲームも同じマスを選びます。2,000 の局面で比べました。'],
+   ['QR に入っているもの', 'プログラムの全部で、3,087 文字です。動かすための <a href="https://kitao.dev/playload/">Playload</a>（kitao さん作）は、スマホがインターネットから読みます。対局は最初から始まります。'],
+   ['3 つのボタン', 'NEW は 1 秒長押し。LEVEL は 1、2、3、2 人対戦。SOUND は音の入り切り。キーボードなら矢印と <kbd>Enter</kbd>。']],
+  small: 'このページは、基板と同じプログラムで動いています。基板は設計だけで、まだ作っていません。音は、基板より 1 オクターブ低くしています。個人の非公式な作品で、Playload や Pyxel とは関係ありません。QRコードは株式会社デンソーウェーブの登録商標です。MIT License、© 2026 haruka_apps。<a href="https://github.com/harukaappscreate/retro-flipside-64">回路図とプログラム</a>' } };
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+let t = T.en, lang = 'en', X, on = true, over = false, sim = 0, last = 0, wire = '';
+const down = new Map();                       // pointer or key -> { q: square } or { k: button }, until: earliest end
+const cells = [];
+const keep = (k, v) => { try { v === undefined || localStorage.setItem('flipside.' + k, v); return localStorage.getItem('flipside.' + k); } catch { return null; } };
+
+function words() {
+  document.documentElement.lang = lang; t = T[lang];
+  $$('[data-t]').forEach(e => e.innerHTML = t[e.dataset.t]);
+  $('#facts').innerHTML = t.facts.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
+  $$('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
+  labels();
+}
+function labels() {
+  $('#power').textContent = on ? t.off : t.on; $('#flip').textContent = over ? t.front : t.over; $('#big').textContent = t.big; $('#big').hidden = !over;
+  $('#plug').setAttribute('aria-label', on ? t.off : t.on); $('#plug').setAttribute('aria-pressed', on); place();
+}
+function place() { const h = $('#plug').offsetWidth * 400 / 60, px = $('#stage').clientHeight / 144; $('#plug').style.top = (on ? 3 * px - h * .965 : 3 * px - h * .965 - 34 * Math.min(1, px / 5)) + 'px'; $('#plug').style.opacity = over ? 0 : 1; $('#plug').style.pointerEvents = over ? 'none' : ''; }
+function power(v) { on = v; down.clear(); if (on) X.power(+keep('level') || 2, keep('sound') === '0' ? 0 : 1); hush(); wire = ''; labels(); text(); }
+
+// ---- sound: a square wave, one octave below the sounder of the board
+let ac, osc, vol, ahead = 0;
+function wake() { if (!ac) { ac = new (window.AudioContext || window.webkitAudioContext)(); osc = ac.createOscillator(); osc.type = 'square'; vol = ac.createGain(); vol.gain.value = 0; const f = ac.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 3200; osc.connect(vol).connect(f).connect(ac.destination); osc.start(); } if (ac.state !== 'running') ac.resume(); }
+let tone = 0;
+function sound(ms) {
+  if (!ac || ac.state !== 'running') return;
+  const a = new Uint16Array(X.memory.buffer, X.tones(), ms), now = ac.currentTime;
+  if (ahead < now + .01 || ahead > now + .15) ahead = now + .04;
+  for (let i = 0; i < ms; i++) if (a[i] !== tone) { tone = a[i]; const at = ahead + i / 1000; if (tone) { osc.frequency.setValueAtTime(tone / 2, at); vol.gain.setValueAtTime(.045, at); } else vol.gain.setValueAtTime(0, at); }
+  ahead += ms / 1000;
+}
+function hush() { if (ac) { vol.gain.cancelScheduledValues(0); vol.gain.value = 0; tone = 0; } }
+
+// ---- light
+const cv = $('#lights'), cx = cv.getContext('2d');
+const AT = [[88, 7.6], [95.4, 7.6]]; for (let q = 0; q < 64; q++) AT.push([12 + 12 * (q % 8), 41.3 + 12 * (q >> 3)]);
+const glow = v => Math.min(255, Math.round(255 * Math.pow(v / 36, .45)));
+let shown = '';
+function draw() {
+  const W = Math.round($('#stage').clientWidth * Math.min(2, devicePixelRatio || 1)), H = Math.round(W * 144 / 114), s = W / 114;
+  const l = on ? new Uint8Array(X.memory.buffer, X.lights(), 198) : new Uint8Array(198), held = [...down.values()].map(d => d.q ?? 'k' + d.k), key = W + '|' + l.join() + held;
+  if (key === shown) return; shown = key;
+  if (cv.width !== W) { cv.width = W; cv.height = H; }
+  cx.globalCompositeOperation = 'source-over'; cx.clearRect(0, 0, W, H); cx.globalCompositeOperation = 'lighter';
+  for (let i = 0; i < 66; i++) {
+    const m = Math.max(l[3 * i], l[3 * i + 1], l[3 * i + 2]); if (!m) continue;
+    const c = [0, 1, 2].map(k => Math.round(glow(m) * Math.pow(l[3 * i + k] / m, .72))).join(), x = (AT[i][0] + 3) * s, y = (AT[i][1] + 3) * s, p = Math.min(1, m / 34), r = (3.2 + 5.4 * p) * s;
+    const g = cx.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, `rgba(${c},.95)`); g.addColorStop(.24, `rgba(${c},.8)`); g.addColorStop(.42, `rgba(${c},.34)`); g.addColorStop(1, `rgba(${c},0)`);
+    cx.fillStyle = g; cx.fillRect(x - r, y - r, 2 * r, 2 * r);
+  }
+  cx.globalCompositeOperation = 'source-over';
+  $$('#cells button, .key').forEach(b => b.style.background = held.includes(b.dataset.k ? 'k' + b.dataset.k : +b.dataset.q) ? (b.dataset.k ? 'radial-gradient(circle at 50% 50%,#0009 0 14%,transparent 34%)' : 'radial-gradient(circle at 50% 41.7%,#0009 0 14%,transparent 34%)') : '');
+}
+function text() {
+  if (!X) return;
+  const [a, b, who, stage, level] = [0, 1, 2, 3, 4].map(i => X.state(i));
+  $('#n0').textContent = on ? a : '–'; $('#n1').textContent = on ? b : '–';
+  const k = !on ? 9 : stage === 6 ? (a > b ? 6 : a < b ? 7 : 8) : stage === 1 && who === 1 ? 10 : stage, s = t.turn[k] + (on ? ` · ${t.level[level - 1]}` : ''); if ($('#turn').textContent !== s) $('#turn').textContent = s;
+  const w = !on ? t.dead : wire || t.rest; if ($('#wire').textContent !== w) $('#wire').textContent = w;
+  if (on) { keep('level', level); keep('sound', X.state(5)); }
+  const lo = X.legal(0) >>> 0, hi = X.legal(1) >>> 0;
+  cells.forEach((c, q) => { const s_ = X.stone(q), can = on && (q < 32 ? lo >>> q : hi >>> (q - 32)) & 1, n = 'ABCDEFGH'[q % 8] + ((q >> 3) + 1) + ', ' + (!on ? '' : s_ ? ['', 'YOU', 'CPU'][s_] : can ? 'can be played' : 'empty'); if (c.ariaLabel !== n) c.ariaLabel = n; });
+}
+function step(ms) {
+  let lo = 0, hi = 0, keys = 0; for (const [id, d] of down) { if (d.up && sim >= d.until) { down.delete(id); continue; } if (d.q !== undefined) d.q < 32 ? lo |= 1 << d.q : hi |= 1 << (d.q - 32); else keys |= d.k; }
+  X.run(ms, lo, hi, keys); sim += ms; sound(ms);
+  for (const d of down.values()) if (d.q !== undefined) { const r = d.q >> 3; wire = t.volt(r + 1, X.millivolts(r), 'ABCDEFGH'[X.letter(r)]); break; }
+}
+function frame(now) {
+  const ms = Math.min(100, Math.round(now - last)); last += ms; if (now - last > 200) last = now;
+  if (on && ms > 0) { step(ms); text(); }
+  draw(); requestAnimationFrame(frame);
+}
+
+// ---- hands
+function press(id, d) { wake(); if (on) down.set(id, { ...d, until: sim + 70 }); }
+const lift = id => { const d = down.get(id); if (d) d.up = true; };
+for (let q = 0; q < 64; q++) { const b = document.createElement('button'); b.type = 'button'; b.dataset.q = q; b.tabIndex = q ? -1 : 0; $('#cells').append(b); cells.push(b); }
+const what = b => b.dataset.k ? { k: +b.dataset.k } : { q: +b.dataset.q };
+[...cells, ...$$('.key')].forEach(b => {
+  b.addEventListener('pointerdown', e => { e.preventDefault(); press('p' + e.pointerId, what(b)); });
+  b.addEventListener('contextmenu', e => e.preventDefault());
+  b.addEventListener('keydown', e => {
+    if ((e.key === 'Enter' || e.key === ' ') && !e.repeat) { e.preventDefault(); press('k', what(b)); }
+    const m = { ArrowUp: -8, ArrowDown: 8, ArrowLeft: -1, ArrowRight: 1 }[e.key];
+    if (m && b.dataset.q) { e.preventDefault(); const q = +b.dataset.q, n = q + m; if (n >= 0 && n < 64 && (Math.abs(m) === 8 || n >> 3 === q >> 3)) { b.tabIndex = -1; cells[n].tabIndex = 0; cells[n].focus(); } }
+  });
+  b.addEventListener('keyup', e => { if (e.key === 'Enter' || e.key === ' ') lift('k'); });
+  b.addEventListener('blur', () => lift('k'));
+});
+addEventListener('pointerup', e => lift('p' + e.pointerId)); addEventListener('pointercancel', e => lift('p' + e.pointerId));
+$('#power').onclick = $('#plug').onclick = () => { wake(); power(!on); };
+$('#flip').onclick = () => { over = !over; $('#board').classList.toggle('over', over); labels(); };
+$('#big').onclick = () => $('#code').showModal(); $('#code').onclick = () => $('#code').close();
+$$('[data-lang]').forEach(b => b.onclick = () => { lang = b.dataset.lang; keep('lang', lang); words(); if (X) { wire = ''; text(); } });
+addEventListener('resize', place); document.addEventListener('visibilitychange', hush);
+if (navigator.maxTouchPoints > 0 || matchMedia('(any-pointer:coarse)').matches) document.documentElement.classList.add('touch');
+lang = keep('lang') === 'ja' ? 'ja' : 'en'; words();
+WebAssembly.instantiate(Uint8Array.from(atob(WASM), c => c.charCodeAt(0)), {}).then(m => { X = m.instance.exports; power(true); last = performance.now(); requestAnimationFrame(frame); });
+</script>
+</body>
+</html>

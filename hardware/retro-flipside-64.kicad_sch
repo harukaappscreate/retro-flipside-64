@@ -1,0 +1,398 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "9cecdeee-a156-4927-9ff6-3c0179e58218")
+  (paper "A3")
+  (title_block
+    (title "RETRO FLIPSIDE 64")
+    (date "2026-12-28")
+    (rev "0.1")
+    (company "haruka_apps")
+    (comment 1 "Retro Board Jam 2026 entry - not built, not tested")
+    (comment 2 "License: MIT (c) 2026 haruka_apps"))
+  (lib_symbols)
+  (sheet
+    (at 35 60)
+    (size 84 34)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 236 214 1))
+    (uuid "afd60b62-eb86-4180-8941-9f936769fc6f")
+    (property "Sheetname" "Power"
+      (at 35 59.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-flipside-64-power.kicad_sch"
+      (at 35 94.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218"
+          (page "2")))))
+  (sheet
+    (at 165 88)
+    (size 84 52)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 222 236 255 1))
+    (uuid "44c6267a-fcd4-4b9d-b419-4e2904506350")
+    (property "Sheetname" "MCU"
+      (at 165 87.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-flipside-64-mcu.kicad_sch"
+      (at 165 140.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218"
+          (page "3")))))
+  (sheet
+    (at 300 60)
+    (size 88 44)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 226 244 226 1))
+    (uuid "a1eedf23-cdd2-4d96-a9a6-0be9b440d80f")
+    (property "Sheetname" "Board keys"
+      (at 300 59.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-flipside-64-keys.kicad_sch"
+      (at 300 104.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218"
+          (page "4")))))
+  (sheet
+    (at 300 128)
+    (size 88 40)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 226 226 1))
+    (uuid "b2db3722-338c-4b9c-83b8-2493cd985768")
+    (property "Sheetname" "Board lights"
+      (at 300 127.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-flipside-64-lights.kicad_sch"
+      (at 300 168.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218"
+          (page "5")))))
+  (sheet
+    (at 35 140)
+    (size 84 30)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 236 236 236 1))
+    (uuid "f9997523-a728-4840-8737-91d7d1c5554e")
+    (property "Sheetname" "Panel"
+      (at 35 139.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-flipside-64-panel.kicad_sch"
+      (at 35 170.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-flipside-64"
+        (path "/9cecdeee-a156-4927-9ff6-3c0179e58218"
+          (page "6")))))
+  (text "USB-C, 5 V (power and USB of the ESP32-S3)"
+    (at 38 67.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "0448ee5b-616c-49e1-83cc-f5b560db0994"))
+  (text "ESD, PTC 1.1 A, surge diode"
+    (at 38 72.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "57839103-3067-4848-8837-faeb4cfa8048"))
+  (text "AP2112K: 3.3 V, up to 600 mA"
+    (at 38 77.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "f70dadcc-3fd0-4efc-8e78-d02aafdcff6a"))
+  (text "ESP32-S3-WROOM-1-N16R8"
+    (at 168 95.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "be065b42-c3df-4c01-a28f-c4f20d4af9cd"))
+  (text "Reads eight ADC lines every millisecond"
+    (at 168 100.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "be52f7f8-5a7a-4a44-a435-a93b09109ba3"))
+  (text "Lights: 74AHCT1G125 lifts the data to 5 V"
+    (at 168 105.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "c5d6c06a-71b8-4c17-afb9-c232ad88352e"))
+  (text "The radio is not used"
+    (at 168 111.1 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "9f2df4b3-0c4d-4510-a3a3-18e86265c00a"))
+  (text "64 buttons, 8 on each wire"
+    (at 303 67.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "01698854-403a-4d6b-b041-c569ad1725a5"))
+  (text "A resistor between neighbours:"
+    (at 303 72.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "05e97dc3-5ce9-4069-818d-0ab77849994d"))
+  (text "the voltage tells which one is pressed"
+    (at 303 77.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "3c58058a-db28-483a-bdd7-d1a63a5cd6e8"))
+  (text "No column wires, so no vias under the board"
+    (at 303 83.1 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "91778896-3bd5-4857-a866-edd62801ced6"))
+  (text "66 x WS2812B-2020-V6"
+    (at 303 135.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "b7e058a8-7ecb-4ffd-81ac-515c92eca871"))
+  (text "YOU, CPU, then A1 to H8"
+    (at 303 140.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "2e5d8e9a-8174-4159-b516-a7208600f58d"))
+  (text "0.1 uF at each, 10 uF on each row"
+    (at 303 145.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "39369f20-4980-40f5-bd04-beb952d1ddee"))
+  (text "NEW, LEVEL, SOUND"
+    (at 38 147.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "02f25df7-e4a1-481c-9197-2974093667ee"))
+  (text "CPT-9019S piezo sounder on two GPIOs"
+    (at 38 152.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "387ab955-48b1-408a-8396-0005125bd501"))
+  (polyline
+    (pts
+      (xy 119 78)
+      (xy 165 105))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "eb5d3b66-aafb-4e9a-aa1f-f8060044f325"))
+  (polyline
+    (pts
+      (xy 162.5082 104.7983)
+      (xy 165 105)
+      (xy 163.6091 102.9227))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "09f908f5-e39a-46bf-8cbe-7f1bb64e5249"))
+  (text "3V3, 5V0, USB"
+    (at 136 86 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "74de8b67-69cb-4322-919d-21f2d898d9f8"))
+  (polyline
+    (pts
+      (xy 119 154)
+      (xy 165 130))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "ef507c16-6cb3-4764-b1ce-7f3c59dd8ea2"))
+  (polyline
+    (pts
+      (xy 163.5072 132.0054)
+      (xy 165 130)
+      (xy 162.5012 130.0772))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "6d4d1ca0-6388-440c-b108-a35128d0f6d5"))
+  (polyline
+    (pts
+      (xy 120.4928 151.9946)
+      (xy 119 154)
+      (xy 121.4988 153.9228))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "c7aeff2a-8b69-4b96-a45f-43593bbd4cad"))
+  (text "buttons, sound"
+    (at 122 139 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "d7c153a3-06aa-4a46-a9be-9375a23af40f"))
+  (polyline
+    (pts
+      (xy 300 85)
+      (xy 249 105))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "a101a8c7-e60c-40a0-a53a-1f6fc64c5b0f"))
+  (polyline
+    (pts
+      (xy 250.6987 103.1658)
+      (xy 249 105)
+      (xy 251.4927 105.1905))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "34e7f813-8c86-416a-994b-40e88d0c4bd7"))
+  (text "8 ADC lines"
+    (at 262 90 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "3aea5e7c-12c9-4838-83c1-5e6c2a823692"))
+  (polyline
+    (pts
+      (xy 249 125)
+      (xy 300 145))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "01971dcf-0513-4d09-bcf4-171c11354b67"))
+  (polyline
+    (pts
+      (xy 297.5073 145.1905)
+      (xy 300 145)
+      (xy 298.3013 143.1658))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "d38d2a4f-be95-4afe-ba66-7a0ac51f7484"))
+  (text "LED data"
+    (at 270 131 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "ed86b485-2c3c-4f76-b7ad-8124fb1c7640"))
+  (text "RETRO FLIPSIDE 64"
+    (at 35 30 0)
+    (effects
+      (font
+        (size 4 4) bold)
+      (justify left bottom))
+    (uuid "7e878ec8-2437-446d-913c-c0587c1aeb83"))
+  (text "A reversi board that prints its own game on the back: pull the plug, turn it over, scan it.  (rev 0.1, 2026-12-28)"
+    (at 35 37 0)
+    (effects
+      (font
+        (size 2 2))
+      (justify left bottom))
+    (uuid "256a5f4d-ae4f-40f9-9b69-05446035a30b"))
+  (text "Not built, not tested. No warranty. The back of the board carries the same game as a QR code; it is only silkscreen and is not in this schematic."
+    (at 35 200 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "b46abd59-7024-4a0c-b3cf-137b9f517b78"))
+  (text "GPIO 46 must be low at reset: R106 pulls it down, and it has no pull-up."
+    (at 35 205.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "c69a87f8-b94e-412d-a5f1-7b9cf456648e"))
+  (text "The light current is limited by the program, not by the circuit: 66 LEDs on full white would need about 2.4 A."
+    (at 35 211 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "a14815a4-2e21-474d-968f-20cf676a0c1a"))
+  (sheet_instances
+    (path "/"
+      (page "1"))))

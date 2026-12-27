@@ -1,0 +1,2 @@
+f3ec30ef1be4f14d3e95837ed3a8a6fc9b1068c64b0d15a5997f14c5f43fff8a  retro-flipside-64.bin
+c795c6f8cda086c208513d5365765fa57536fcaca3aaecc1241cc0e024102f7c  test_on_bare_esp32s3_app.bin
