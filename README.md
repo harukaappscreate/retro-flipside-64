@@ -20,6 +20,9 @@ on its back. Your phone does the typing.
 
 An entry for **Retro Board Jam 2026** (fabPlane) by haruka_apps.
 
+**Printed on paper in black and white, the code already opens the game** with the normal camera of an iPhone and of Android phones, 3 times of 3 each.
+[What has been checked](#what-has-been-checked-and-what-has-not)
+
 > **This is an unofficial project by one person, not affiliated with fabPlane, Espressif, Playload or Pyxel.**
 > **The board has not been manufactured or tested yet.** Use at your own risk. No warranty.
 
@@ -96,8 +99,8 @@ white shapes are 0.05 mm smaller on each side, because ink spreads.
 
 Nobody has built it yet, so take this as the plan.
 
-1. **Order the board with assembly.** `hardware/manufacturing/retro-flipside-64_gerbers.zip`: 4 layers, 108 x 138 mm, 1.6 mm, **matte green** solder mask, **white**
-   silkscreen. Parts are in `..._bom.csv`, with a shop and a link for each, their places in `..._positions.csv`. One side only.
+1. **Order the board with assembly.** `hardware/manufacturing/retro-flipside-64_gerbers.zip`: 4 layers, 108 x 138 mm, 1.6 mm, ENIG finish, smallest hole 0.2 mm,
+   **matte green** solder mask, **white** silkscreen. Parts are in `..._bom.csv`, with a shop and a link for each, their places in `..._positions.csv`. One side only.
    PCBWay asks for an extra charge for matte green.
 2. **Write this into the notes of the order:** *"The white pattern on the back is a QR code. Please do not correct, invert or edit it, and add no text to it."* And:
    *"The LEDs WS2812B-2020-V6 are moisture sensitive (MSL 5a). Please buy them from the link in the parts list, or ask me."* At PCBWay, also choose
